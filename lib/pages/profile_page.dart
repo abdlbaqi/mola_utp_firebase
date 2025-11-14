@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/material.dart';
 import 'package:utp/pages/home_page.dart' as home;
 import 'package:utp/pages/riwayat_pesanan.dart' as riwayat;
 import 'package:utp/pages/promo.dart' as promo;
