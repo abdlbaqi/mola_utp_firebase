@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "709572023272",
+    "project_id": "mola-project-810d1",
+    "storage_bucket": "mola-project-810d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709572023272:android:7c9e84ac28d46831090a5d",
+        "android_client_info": {
+          "package_name": "com.example.utp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIVLniEy_3iCNXrl6_JYZPn0iGwm2rkD4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
