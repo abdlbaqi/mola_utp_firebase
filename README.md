@@ -1,6 +1,6 @@
 # UTP
 
-A new Flutter project.
+A new Flutter project for UTP.
 
 MTIX-FUAD ABDUL BAQI
 
